@@ -6,7 +6,7 @@ import heroIllustration from '@/assets/illustrations/hero.svg?raw';
 const { hero } = Astro.locals.starlightRoute.entry.data;
 
 // Shows the illustration instead of an image file, so that it follows the theme.
-if (hero) hero.image = { html: heroIllustration };
+if (hero) hero.image = { html: heroIllustration, alt: hero.title ?? 'All Contributors' };
 ---
 
 <Default {...Astro.props}>
